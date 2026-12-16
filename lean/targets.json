@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-205853-6667-ChromaticNumberBoundedByCliqueNumberAndMaximumDegree",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "1edf441711754ec0e8027a71e8b53fdf17c78b030100fe73e099d74efc31ee5c",
+      "source": {
+        "revision": "2fbca95a710b1ab685d3820ba531bc615f4b1c2d",
+        "path": "README.md",
+        "sha256": "b95dd47b2a4f7dda98362a62fb067b8be8937b9a4c64eee785655eb21f1a41bb",
+        "authors": [
+          "Bruce A. Reed"
+        ],
+        "locator": "Bruce A. Reed, Omega, Delta, and Chi, Journal of Graph Theory 27(4), 177–212 (1998), Conjecture 1. Kawarabayashi and Picasarri-Arrieta restate it with this original number in arXiv:2407.05827v5, Section 1, Conjecture 1.1, reference 37.",
+        "prior_credit": "Bruce A. Reed proposed the bound and proved a positive-weight relaxation. Eoin Hurley, Rémi de Joannis de Verclos and Ross J. Kang strengthened that relaxation for sufficiently large maximum degree. Ross J. Kang and Matthieu Rosenfeld proved the conjectured bound for triangle-free graphs of sufficiently large maximum degree. Gaël Meloux’s project proved five-colorability for finite triangle-free graphs of maximum degree at most six. Mira Leung formalized the conjectured bound in the case with maximum degree exactly six and clique number exactly two, allowing arbitrary vertex sets in that case."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does every finite simple graph $G$ satisfy the following bound?\n\n$$\\chi(G)\\le \\left\\lceil\\frac{\\omega(G)+\\Delta(G)+1}{2}\\right\\rceil = \\left\\lfloor\\frac{\\omega(G)+\\Delta(G)+2}{2}\\right\\rfloor.$$",
+          "title": "Reed’s omega, delta, and chi conjecture for finite simple graphs",
+          "value": "A single finite-graph target fixes the proposed relation between three basic graph invariants. It accepts a proof of the bound for every graph or a disproof from a finite counterexample."
+        },
+        "zh": {
+          "statement": "每个有限简单图 $G$ 都满足下列上界吗？\n\n$$\\chi(G)\\le \\left\\lceil\\frac{\\omega(G)+\\Delta(G)+1}{2}\\right\\rceil = \\left\\lfloor\\frac{\\omega(G)+\\Delta(G)+2}{2}\\right\\rfloor.$$",
+          "title": "Reed 的有限简单图团数、最大度与色数猜想",
+          "value": "把顶点染色的三个基本图参数之间的精确关系固定为一个有限图命题。既可验证普遍上界的证明，也可验证由有限反例给出的否证。"
+        }
+      }
+    }
+  }
 }
